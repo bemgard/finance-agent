@@ -1,0 +1,9 @@
+llama-index
+llama-index-llms-anthropic
+llama-index-embeddings-openai
+pandas
+sqlalchemy
+fastapi
+uvicorn
+python-dotenv
+anthropic
